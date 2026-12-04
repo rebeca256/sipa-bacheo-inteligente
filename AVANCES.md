@@ -413,3 +413,12 @@ Carpeta nueva `bd/`, probada en SQL Server 2025 (`localhost`):
 ## 18 nov 2026 · Cuarta ronda de la auditoría de Codex (8.6 → reevaluación)
 - Alta de reportes: candado de reincidencia antes de insertar; prueba con altas y reconstrucción simultáneas.
 - Validación del riesgo solo con información al cierre de 2018; documento de Probabilidad regenerado. Pruebas 39/39.
+
+## 26 nov 2026 · Cálculo: unidades explícitas (observación de la docente)
+- Avance de Cálculo Integral: nueva "Tabla 0" de magnitudes y unidades (meses, m³, m², toneladas, pesos) y párrafo "De qué hablamos" (bache típico de la base SIPA).
+- Unidades en cada fórmula, tabla y pie de figura; comprobación de unidades de la integral (m³/mes × mes = m³) y de A(T) (pesos por mes).
+- Se definen k como "% al mes", la profundidad d, el costo c por m³ del plan preventivo y los meses de cada temporada.
+
+## 3 dic 2026 · Fase 0: aporte de Ithan integrado (PR #1)
+- Entregable final: matrícula de Ithan en la tabla de integrantes y su fila de la sección 3.1 (percepción inicial fechada el 27/11/26 y contraste con la evidencia: flujo vehicular se modificó; seguimiento y lluvias se mantuvieron).
+- Pendiente: matrículas y filas 3.1 de Sandra, Joshua y Rebeca, y el párrafo de síntesis tras las dos tablas. El .docx es binario: editarlo por turnos (pull → editar → push).
