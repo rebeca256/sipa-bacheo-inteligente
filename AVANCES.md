@@ -428,3 +428,8 @@ Carpeta nueva `bd/`, probada en SQL Server 2025 (`localhost`):
 - Presentación final: "10 criterios" (antes 6); escenario conservador corregido a $2.5 M (antes decía $6.59 M); costo de SIPA $360 mil.
 - Guion final: las mismas correcciones, más frases sobre el material en la ficha, el bache que pasa del lugar 169 al 1 y el dilema de equidad (FIFO 6 % de rojos a tiempo contra SIPA 100 %).
 - Huecos conocidos que se defienden de palabra: TRANSITO y PERSONAS son neutros (0.5) porque las tablas tramo y aforo están vacías.
+
+## 7 dic 2026 · Entrega final de Fundamentos de Bases de Datos
+- Entregable final: fila de Sandra en la tabla 3.1 (fecha 07/12/26), párrafo de síntesis redactado a partir de las filas de Sandra, Rebeca e Ithan, sin las instrucciones "[PARA EL EQUIPO]". La fila de Joshua se quitó (no entregó su texto).
+- `SIPA_entrega_BD.zip`: script único `SIPA_script_completo.sql` (los 16 scripts de `bd/` en orden), carpeta `bd/`, datos que carga el script, tablero y `LEEME.md`.
+- Presentación final exportada a `pdf/presentacion_SIPA_final.pdf` (9 diapositivas).
