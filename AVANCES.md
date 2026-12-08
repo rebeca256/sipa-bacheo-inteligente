@@ -433,3 +433,5 @@ Carpeta nueva `bd/`, probada en SQL Server 2025 (`localhost`):
 - Entregable final: fila de Sandra en la tabla 3.1 (fecha 07/12/26), párrafo de síntesis redactado a partir de las filas de Sandra, Rebeca e Ithan, sin las instrucciones "[PARA EL EQUIPO]". La fila de Joshua se quitó (no entregó su texto).
 - `SIPA_entrega_BD.zip`: script único `SIPA_script_completo.sql` (los 16 scripts de `bd/` en orden), carpeta `bd/`, datos que carga el script, tablero y `LEEME.md`.
 - Presentación final exportada a `pdf/presentacion_SIPA_final.pdf` (9 diapositivas).
+- Fila y matrícula de Joshua integradas (versión `entregable_final_SIPA_R.docx`), con ortografía corregida; frase sobre su percepción en el párrafo de síntesis. Documento exportado a `pdf/entregable_final_SIPA.pdf` (18 páginas).
+- `entrega_completa_PP.zip`: paquete para subir a la plataforma (1_Documento, 2_Presentacion, 3_Script_BD_y_Aplicativo).
