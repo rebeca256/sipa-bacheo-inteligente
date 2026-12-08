@@ -422,3 +422,9 @@ Carpeta nueva `bd/`, probada en SQL Server 2025 (`localhost`):
 ## 3 dic 2026 · Fase 0: aporte de Ithan integrado (PR #1)
 - Entregable final: matrícula de Ithan en la tabla de integrantes y su fila de la sección 3.1 (percepción inicial fechada el 27/11/26 y contraste con la evidencia: flujo vehicular se modificó; seguimiento y lluvias se mantuvieron).
 - Pendiente: matrículas y filas 3.1 de Sandra, Joshua y Rebeca, y el párrafo de síntesis tras las dos tablas. El .docx es binario: editarlo por turnos (pull → editar → push).
+
+## 7 dic 2026 · Revisión contra la rúbrica del prototípico
+- Tablero: la ficha del bache muestra el material estimado (t de mezcla = área × profundidad × 2.4 t/m³ × 1.10, igual que Cálculo). Pruebas e2e 7/7.
+- Presentación final: "10 criterios" (antes 6); escenario conservador corregido a $2.5 M (antes decía $6.59 M); costo de SIPA $360 mil.
+- Guion final: las mismas correcciones, más frases sobre el material en la ficha, el bache que pasa del lugar 169 al 1 y el dilema de equidad (FIFO 6 % de rojos a tiempo contra SIPA 100 %).
+- Huecos conocidos que se defienden de palabra: TRANSITO y PERSONAS son neutros (0.5) porque las tablas tramo y aforo están vacías.

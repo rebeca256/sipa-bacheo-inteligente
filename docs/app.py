@@ -906,10 +906,15 @@ def ficha(id_bache, lugar=None, total=None):
              "tarifa SIPA por m²", None, None),
         ])
         num = lambda v, f: f.format(float(v)) if pd.notna(v) else "—"
+        # Material: volumen del bache (área × profundidad) × densidad × desperdicio,
+        # mismas constantes que calculo/degradacion.py (2.4 t/m³ y 10 % extra)
+        material = (float(b.area_m2) * float(b.profundidad_cm) / 100 * 2.4 * 1.10
+                    if pd.notna(b.area_m2) and pd.notna(b.profundidad_cm) else None)
         st.markdown(f"""<div class="datos">
             <div>Severidad<b>{num(b.severidad, "{:.1f}")}</b></div>
             <div>Profundidad<b>{num(b.profundidad_cm, "{:.1f} cm")}</b></div>
             <div>Área<b>{num(b.area_m2, "{:.2f} m²")}</b></div>
+            <div>Material estimado<b>{num(material, "{:.2f} t de mezcla")}</b></div>
             <div>Reportes<b>{int(b.reportes) if pd.notna(b.reportes) else "—"}</b></div>
             <div>Territorio<b>{str(b.territorio).title()}</b></div></div>""", unsafe_allow_html=True)
     if pd.notna(b.id_calculo):
